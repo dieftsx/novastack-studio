@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NovaStack Studio 🚀
 
-## Getting Started
+**O seu Solo Dev Studio.** Transformando ideias em produtos digitais reais. <br>
+Este é o repositório oficial da página de destino (landing page) do **NovaStack Studio**, desenvolvida com as tecnologias web mais modernas para garantir máxima performance, SEO e um design focado em conversão.
 
-First, run the development server:
+## 🌟 Sobre o Projeto
+
+O NovaStack Studio é uma iniciativa "Solo Dev" dedicada a entregar:
+- **SaaS & MVPs:** Validação de ideias e construção rápida de protótipos e softwares escaláveis.
+- **Plataformas Comunitárias:** Sistemas de engajamento e gestão para ONGs, igrejas e grupos locais.
+- **Inteligência Artificial:** Integração de LLMs em fluxos de dados, automação e assistentes inteligentes para empresas.
+
+## 🛠️ Tecnologias Utilizadas
+
+- **[Next.js](https://nextjs.org)**: Framework React com Server-Side Rendering e geração estática (App Router).
+- **[React](https://reactjs.org/)**: Biblioteca para construção de interfaces de usuário.
+- **[TypeScript](https://www.typescriptlang.org/)**: Tipagem estática para maior segurança e previsibilidade do código.
+- **[CSS Modules](https://github.com/css-modules/css-modules)**: Estilização modularizada com classes únicas, suportando design responsivo e `glassmorphism`.
+
+## ⚙️ Pré-requisitos e Execução Local
+
+Siga as instruções abaixo para obter uma cópia local do projeto e rodar a aplicação em seu ambiente:
+
+### 1. Clonando o repositório
+```bash
+git clone git@github.com:dieftsx/novastack-studio.git
+cd novastack-studio
+```
+
+### 2. Instalando as dependências
+Certifique-se de ter o Node.js instalado e execute o seguinte comando:
+
+```bash
+npm install
+```
+
+### 3. Rodando o Servidor de Desenvolvimento
+Inicie a aplicação no seu navegador padrão:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) com o seu browser para ver o resultado. Você pode começar a editar a página modificando o arquivo `app/page.tsx`!
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Estrutura de Diretórios (Principais)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/` - Arquivos de roteamento, layouts principais e páginas (Next.js App Router).
+- `src/components/` - Componentes reutilizados pela aplicação (ex: _Componente de Portfólio com paginação_).
+- `public/` - Ativos estáticos e mídias visuais puras.
 
-## Learn More
+## 📬 Contato e Informações
 
-To learn more about Next.js, take a look at the following resources:
+Desenvolvido com foco e resiliência por **Dieferson**. <br>
+Para acessar o perfil, confira [GitHub: dieftsx](https://github.com/dieftsx) ou entre em contato pelo botão oficial de [WhatsApp](https://wa.me/5569993928620) implementado no rodapé da página.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*© 2026 NovaStack Studio.*
